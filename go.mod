@@ -5,7 +5,7 @@ go 1.25.4
 require (
 	github.com/gobwas/glob v0.2.3
 	github.com/gofiber/contrib/websocket v1.3.2
-	github.com/gofiber/fiber/v2 v2.52.10
+	github.com/gofiber/fiber/v2 v2.52.11
 	github.com/shirou/gopsutil/v3 v3.24.5
 	golang.org/x/time v0.9.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
